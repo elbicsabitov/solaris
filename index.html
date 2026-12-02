@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solaris — a map of the building before the team goes in</title>
+<meta name="description" content="Solaris is an autonomous drone swarm that goes into a building first, maps it room by room and shows every team member what has been scanned and what has not.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050607">
+<link rel="canonical" href="https://elbicsabitov.github.io/solaris/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solaris">
+<meta property="og:url" content="https://elbicsabitov.github.io/solaris/">
+<meta property="og:title" content="Solaris — a map of the building before the team goes in">
+<meta property="og:description" content="An autonomous drone swarm goes in first, maps the building room by room and shows every team member what has been scanned and what has not.">
+<meta property="og:image" content="https://elbicsabitov.github.io/solaris/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/touch.png">
+<link rel="preload" href="assets/fonts/Manrope-normal-200_800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/site-fonts.css?v=12021612">
+<link rel="stylesheet" href="assets/css/site.css?v=12021612">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<a class="skip" href="#system">Skip the film</a>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="logo" href="#hero" aria-label="Solaris"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><path d="M12 1.9a10.1 10.1 0 1 0 10.1 10.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 5.5a6.5 6.5 0 0 1 6.5 6.5" stroke="#ff6a1a" stroke-width="1.8" stroke-linecap="round"/></svg><span>SOLARIS</span></a>
+  <nav class="nav" aria-label="Sections"><a href="#system">System</a><a href="#autonomy">Autonomy</a><a href="#view">Team view</a><a href="#swarm">Swarm</a><a href="#s1">S1</a></nav>
+  <a class="btn fill" href="#demo">Request a demo</a>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i></button>
+ </div>
+</header>
+<nav class="sheet" id="sheet" aria-label="Menu"><a href="#system">System</a><a href="#autonomy">Autonomy</a><a href="#view">Team view</a><a href="#swarm">Swarm</a><a href="#s1">S1</a><a href="#demo">Request a demo</a></nav>
+
+<main>
+<section class="screen hero" id="hero" aria-label="Film">
+ <video class="bg" id="film" poster="assets/img/film.jpg" autoplay muted loop playsinline preload="metadata"></video>
+ <script>(function (v) { var w = innerWidth, c = navigator.connection || {}, size = c.saveData || c.downlink < 1.5 || w < 760 ? 480 : (w < 1500 && (devicePixelRatio || 1) < 1.5) || c.downlink < 6 ? 720 : 1080; v.src = 'assets/media/film-' + size + '.mp4'; })(document.getElementById('film'));</script>
+ <div class="shade"></div>
+ <div class="wrap">
+  <div class="bar"><button class="btn line" type="button" data-cinema><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1v12l11-6z" fill="currentColor"/></svg>Watch the film · 0:58</button><a class="btn fill" href="#demo">Request a demo</a></div>
+ </div>
+</section>
+
+<section class="say" id="system">
+ <div class="wrap">
+  <span class="kicker">Solaris · autonomous building search</span>
+  <h1 id="claim">A map of the building before the team goes in</h1>
+  <p class="lead" data-reveal>The first one through the door should not be a person. Solaris sends a swarm of autonomous drones in first. They search room by room, floor by floor, and show every team member what has been scanned and what has not.</p>
+  <div class="for" data-reveal>
+   <span class="chip">Built for</span>
+   <ul class="cycle" data-cycle="1500"><li>Hostage rescue</li><li>Barricaded suspects</li><li>Counter-terrorism</li><li>High-risk entry</li><li>Building search</li><li>Search and rescue</li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="glance" aria-label="At a glance">
+ <div class="wrap grid">
+  <button class="play" type="button" data-cinema data-reveal aria-label="Watch the Solaris film, 58 seconds, with sound">
+   <img src="assets/img/film.jpg" alt="" loading="lazy" width="1920" height="1080">
+   <span class="go"><i><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1v12l11-6z" fill="currentColor"/></svg></i><span><b>Watch the Solaris film</b><span>0:58 · with sound</span></span></span>
+  </button>
+  <ul class="tiles" data-reveal>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="3"/><path d="M8.5 23.5a10.6 10.6 0 0 1 0-15M23.5 8.5a10.6 10.6 0 0 1 0 15M4.5 27.5a16.3 16.3 0 0 1 0-23M27.5 4.5a16.3 16.3 0 0 1 0 23"/></svg><b>Two 360° lidars</b></li>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="16" r="9"/><path d="M16 3v6M16 23v6M3 16h6M23 16h6M5 5l22 22"/></svg><b>No GPS needed</b></li>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 19.5A11 11 0 1 1 12.5 6 8.6 8.6 0 0 0 26 19.5z"/></svg><b>Flies in the dark</b></li>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 27h6v-6h6v-6h6V9h6"/></svg><b>Stairs and floors</b></li>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><circle cx="16" cy="7" r="2.6"/><circle cx="7" cy="14" r="2.6"/><circle cx="25" cy="14" r="2.6"/><circle cx="10.5" cy="25" r="2.6"/><circle cx="21.5" cy="25" r="2.6"/></svg><b>One command for the swarm</b></li>
+   <li class="tile"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h24v20H4zM13 6v9h-9M13 20v6M20 6v6M20 17v9M20 17h8"/></svg><b>A live map for the team</b></li>
+  </ul>
+ </div>
+</section>
+
+<section class="screen chapter" id="autonomy" aria-label="On its own" data-watch>
+ <video class="bg" data-src="assets/media/launch.mp4" data-poster="assets/img/launch.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><p class="says">From the hand. From a distance.</p><p>The team stops short of the building. The drone leaves the glove and flies the rest of the way on its own.</p><span class="word" style="--n:9" aria-hidden="true">On its own</span></div>
+</section>
+
+<section class="screen engine" aria-label="Autonomy">
+ <video class="bg" data-src="assets/media/dark.mp4" data-poster="assets/img/dark.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap">
+  <span class="kicker">Solaris autonomy</span>
+  <ul class="stack" data-cycle="1700"><li>Two lidars hold the position</li><li>No GPS needed</li><li>No light needed</li></ul>
+  <p class="small">S1 navigates on two 360° lidars and builds the map on board. A dark house is the same to it as a lit one.</p>
+ </div>
+</section>
+
+<section class="band" aria-label="Floor plan">
+ <div class="wrap split">
+  <div data-reveal><span class="kicker">Live floor plan</span><h2>A floor plan drawn in flight</h2><p class="lead">The lidars of the drone draw the plan of the house while it flies, and the team receives it at once. Rooms the drone could not enter stay marked as not scanned.</p></div>
+  <div class="board" data-reveal>
+   <div class="hud" aria-hidden="true"><span data-hud="scanned">Scanned 0 of 11</span><span data-hud="partial"></span><span data-hud="closed"></span><span class="warm" data-hud="person"></span><span class="clock" data-hud="clock">T+00:00</span></div>
+   <canvas id="plan" role="img" aria-label="Two floor plans of a house are drawn by lidar points as the drone moves through the rooms; closed rooms stay hatched, a person is marked in the bedroom upstairs"></canvas>
+   <div class="legend"><span><i class="dots"></i>Lidar points</span><span><i class="not"></i>Not scanned</span><span><i class="who"></i>Person</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="screen" aria-label="Stairs and floors">
+ <video class="bg" data-src="assets/media/stairs.mp4" data-poster="assets/img/stairs.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><div class="glass" data-reveal><span class="kicker">Whole building</span><h2>Stairs and floors</h2><p>The swarm moves between floors by the stairs and searches the whole building, not a single room.</p></div></div>
+</section>
+
+<section class="screen chapter" aria-label="Through walls" data-watch>
+ <video class="bg" data-src="assets/media/glasses.mp4" data-poster="assets/img/glasses.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><p class="says">What the drone has seen, the team sees.</p><span class="word" style="--n:12" aria-hidden="true">Through walls</span></div>
+</section>
+
+<section class="screen view" id="view" aria-label="Team view">
+ <video class="bg" id="viewer" data-src="assets/media/wall.mp4" data-poster="assets/img/wall.jpg" muted playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap">
+  <div class="glass">
+   <span class="kicker">Team view</span>
+   <div id="p-wall" role="tabpanel" aria-labelledby="t-wall"><h2>See what is behind the wall</h2><p>The floor plan grows while the swarm flies. Rooms it could not enter stay marked as not scanned. The map reaches every team member; the next step is glasses that show it right over the wall.</p></div>
+   <div id="p-entry" role="tabpanel" aria-labelledby="t-entry" hidden><h2>Seen before the door opens</h2><p>What the drone has seen, the team sees: which room, how far, facing which way.</p></div>
+   <div id="p-track" role="tabpanel" aria-labelledby="t-track" hidden><h2>Always know where the drone is</h2><p>A marker stays on the drone with the distance to it, also after it has gone inside.</p></div>
+   <div class="tabs" role="tablist" aria-label="What the team sees">
+    <button type="button" role="tab" id="t-wall" aria-controls="p-wall" aria-selected="true" data-view="wall">Behind the wall</button>
+    <button type="button" role="tab" id="t-entry" aria-controls="p-entry" aria-selected="false" data-view="entry" tabindex="-1">Before the door</button>
+    <button type="button" role="tab" id="t-track" aria-controls="p-track" aria-selected="false" data-view="track" tabindex="-1">Drone in sight</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="screen right" aria-label="The point">
+ <video class="bg" data-src="assets/media/enter.mp4" data-poster="assets/img/enter.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><div class="glass" data-reveal><span class="kicker">The point</span><h2>Enter a building you already know</h2><p>People go in after the map is drawn: which rooms are clear, which are not, and where the person is.</p></div></div>
+</section>
+
+<section class="screen chapter" aria-label="Swarm" data-watch>
+ <video class="bg" data-src="assets/media/air.mp4" data-poster="assets/img/air.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><p class="says">The team stays back. The swarm goes in.</p><span class="word" style="--n:5" aria-hidden="true">Swarm</span></div>
+</section>
+
+<section class="band swarm" id="swarm">
+ <div class="wrap">
+  <span class="kicker">Swarm flight</span>
+  <h2 data-reveal>Five drones search four floors in 32 minutes</h2>
+  <p class="lead" data-reveal>The reference run: a four-storey building, five drones, one command. The drones divide the rooms among themselves, keep a link to each other and report every place they could not reach.</p>
+  <div class="board" data-reveal>
+   <div class="hud" aria-hidden="true"><span data-hud="link">Drones 5 · linked</span><span data-hud="scanned">Scanned 0 of 28</span><span data-hud="closed"></span><span class="clock" data-hud="clock">00:00</span></div>
+   <canvas id="building" role="img" aria-label="Four floors of a building, one above another: five drones spread along the corridors and up the stairs, each room is outlined by lidar points when a drone has scanned it, two rooms with closed doors stay hatched"></canvas>
+   <div class="legend"><span><i class="dots"></i>Scanned room</span><span><i class="not"></i>Not scanned</span></div>
+  </div>
+  <div class="nums"><div><b data-count="5">5</b><span>drones working as one group</span></div><div><b data-count="4">4</b><span>floors, taken by the stairs</span></div><div><b data-count="32">32</b><span>minutes from the entrance to the last room</span></div></div>
+ </div>
+</section>
+
+<section class="band s1" id="s1">
+ <div class="wrap">
+  <span class="kicker">The aircraft</span>
+  <h2 data-reveal>S1. Built for flying indoors.</h2>
+  <p class="lead" data-reveal>S1 is built around two lidars and an on-board computer. It holds its position without satellites and builds the map on board.</p>
+  <div class="stage" id="stage" data-reveal><img src="assets/img/s1-front.jpg" alt="S1 aircraft, front view" width="1344" height="760" loading="lazy"><img class="off" alt="" width="1344" height="760"></div>
+  <div class="tabs" role="tablist" aria-label="Views of the aircraft">
+   <button type="button" role="tab" aria-selected="true" data-shot="front">Front</button><button type="button" role="tab" aria-selected="false" data-shot="rear" tabindex="-1">Rear</button><button type="button" role="tab" aria-selected="false" data-shot="side" tabindex="-1">Side</button><button type="button" role="tab" aria-selected="false" data-shot="top" tabindex="-1">Top</button>
+  </div>
+  <div class="big" data-reveal><div><b>2 × 360°</b><span>lidars</span></div><div><b>2.5 kg</b><span>take-off weight</span></div><div><b>9–14 min</b><span>flight time</span></div><div><b>327 mm</b><span>motor diagonal</span></div></div>
+  <details class="all" id="specs">
+   <summary>All specifications<i aria-hidden="true"></i></summary>
+   <dl class="table">
+    <div><dt>Airframe</dt><dd>Quadcopter<small>Carbon-fibre frame, 7-inch propellers</small></dd></div>
+    <div><dt>Size, motor to motor</dt><dd>270 × 199 mm<small>327 mm diagonal</small></dd></div>
+    <div><dt>Take-off weight</dt><dd>2.5 kg<small>With one battery; about 3 kg with two</small></dd></div>
+    <div><dt>Flight time</dt><dd>9–14 minutes<small>One or two batteries, down to a 15 % reserve</small></dd></div>
+    <div><dt>Lidars</dt><dd>2 × 360°<small>One looks forward, one looks down</small></dd></div>
+    <div><dt>Height sensor</dt><dd>Laser rangefinder</dd></div>
+    <div><dt>On-board computer</dt><dd>NVIDIA Jetson Orin NX, 16 GB</dd></div>
+    <div><dt>Autopilot</dt><dd>Pixhawk 6C, PX4</dd></div>
+    <div><dt>Battery</dt><dd>6S, 5,000 mAh, 111 Wh<small>One or two</small></dd></div>
+    <div><dt>Link</dt><dd>Wi-Fi, 5 GHz<small>Between the drones and to the ground</small></dd></div>
+    <div><dt>Manual control</dt><dd>2.4 GHz remote<small>Backup channel</small></dd></div>
+    <div><dt>Positioning</dt><dd>Lidar, on board<small>No satellite signal needed</small></dd></div>
+   </dl>
+  </details>
+ </div>
+</section>
+
+<section class="band more" aria-label="More">
+ <div class="wrap">
+  <div data-reveal><h2 class="word" style="--n:13">There is more</h2></div>
+  <ul class="cards" data-reveal>
+   <li class="card"><span class="n">01</span><h3>The map is built on board</h3><p>The drone builds the map in flight on its own computer. It does not need a server to know where it is.</p></li>
+   <li class="card"><span class="n">02</span><h3>A report of what was missed</h3><p>The system shows not only what has been covered, but every place the drones could not reach.</p></li>
+   <li class="card"><span class="n">03</span><h3>One command for the whole swarm</h3><p>The operator starts the search and watches the map. Nobody flies each drone by hand.</p></li>
+   <li class="card"><span class="n">04</span><h3>The drones share the building</h3><p>They divide the floors and rooms among themselves and keep a link to each other.</p></li>
+   <li class="card"><span class="n">05</span><h3>Manual control when needed</h3><p>A separate 2.4 GHz channel is kept as a backup for a pilot.</p></li>
+   <li class="card"><span class="n">06</span><h3>One or two batteries</h3><p>One battery for short sorties, two for the full flight time.</p></li>
+   <li class="card"><span class="n">07</span><h3>Units you can replace</h3><p>S1 is assembled from separate units. Each one can be replaced on its own.</p></li>
+   <li class="card"><span class="n">08</span><h3>Open autopilot</h3><p>Flight is handled by PX4 on a Pixhawk 6C. Position comes from the on-board computer.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="screen chapter" aria-label="Everyone goes home">
+ <video class="bg" data-src="assets/media/home.mp4" data-poster="assets/img/home.jpg" muted loop playsinline preload="none"></video><div class="shade"></div>
+ <div class="wrap"><h2 class="close" data-reveal>Everyone<br>goes home</h2></div>
+</section>
+
+<section class="demo" id="demo">
+ <img class="bg" src="assets/img/out.jpg" alt="" loading="lazy" width="1280" height="720">
+ <div class="wrap">
+  <div data-reveal><span class="kicker">Demo</span><h2>See the swarm fly</h2><p class="lead">Leave a contact. We will agree on a time and show the system on the plan of your building.</p></div>
+  <div class="glass" id="request">
+   <form id="form" novalidate>
+    <label><span>Organisation</span><input name="organisation" autocomplete="organization" required maxlength="160"><span class="why" aria-live="polite"></span></label>
+    <label><span>Your name</span><input name="name" autocomplete="name" required maxlength="120"><span class="why" aria-live="polite"></span></label>
+    <div class="pair">
+     <label><span>Email</span><input name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160"><span class="why" aria-live="polite"></span></label>
+     <label><span>Phone <em>(optional)</em></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40"><span class="why"></span></label>
+    </div>
+    <label><span>What you would like to see <em>(optional)</em></span><textarea name="message" maxlength="2000"></textarea></label>
+    <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="oops" role="alert">The request was not sent. Please try again in a few minutes.</p>
+    <button class="btn fill" type="submit">Send request</button>
+    <p class="fine">We use these details only to answer your request. <a href="privacy.html">Privacy</a></p>
+   </form>
+   <div class="done" role="status" tabindex="-1"><h3>Request received</h3><p>We will get back to you at the contact you left.</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="cols">
+   <div><a class="logo" href="#hero" aria-label="Solaris"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><path d="M12 1.9a10.1 10.1 0 1 0 10.1 10.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 5.5a6.5 6.5 0 0 1 6.5 6.5" stroke="#ff6a1a" stroke-width="1.8" stroke-linecap="round"/></svg><span>SOLARIS</span></a><p class="about">A swarm of autonomous drones for searching buildings.</p></div>
+   <div><h4>System</h4><ul><li><a href="#autonomy">Autonomy</a></li><li><a href="#view">Team view</a></li><li><a href="#swarm">Swarm flight</a></li></ul></div>
+   <div><h4>Aircraft</h4><ul><li><a href="#s1">S1</a></li><li><a href="#specs" data-open-specs>Specifications</a></li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="#demo">Request a demo</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+  </div>
+  <div class="base"><span>© 2026 Solaris</span><span>Autonomous building search</span></div>
+ </div>
+</footer>
+
+<dialog class="cinema" id="cinema" aria-label="The Solaris film">
+ <button class="btn line x" type="button" data-close>Close</button>
+ <video id="reel" controls playsinline preload="none" poster="assets/img/film.jpg"></video>
+</dialog>
+
+<script src="assets/js/config.js?v=12021612"></script>
+<script src="assets/js/plan.js?v=12021612"></script>
+<script src="assets/js/site.js?v=12021612"></script>
+</body>
+</html>
