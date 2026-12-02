@@ -128,7 +128,7 @@
 
   /* the film in full, with sound */
   if (cinema && reel) {
-    const net = navigator.connection || {}, slow = net.saveData || /2g|3g/.test(net.effectiveType || '');
+    const slow = (navigator.connection || {}).saveData;   // the size follows the screen; the estimate of speed a browser gives is not used: a long ping alone makes it call a fast line slow
     const file = () => `assets/media/film-${slow ? 480 : innerWidth < 760 ? 720 : 1080}.mp4`;
     $$('[data-cinema]').forEach((button) => button.addEventListener('click', () => {
       if (!cinema.showModal) { location.href = file(); return; }
