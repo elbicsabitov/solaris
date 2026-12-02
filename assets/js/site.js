@@ -128,7 +128,8 @@
 
   /* the film in full, with sound */
   if (cinema && reel) {
-    const file = () => `assets/media/film-${innerWidth < 760 ? 720 : 1080}.mp4`;
+    const net = navigator.connection || {}, slow = net.saveData || /2g|3g/.test(net.effectiveType || '');
+    const file = () => `assets/media/film-${slow ? 480 : innerWidth < 760 ? 720 : 1080}.mp4`;
     $$('[data-cinema]').forEach((button) => button.addEventListener('click', () => {
       if (!cinema.showModal) { location.href = file(); return; }
       if (!reel.getAttribute('src')) reel.src = file();
